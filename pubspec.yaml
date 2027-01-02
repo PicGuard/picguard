@@ -38,7 +38,7 @@ dependencies:
   flutter_web_plugins:
     sdk: flutter
   form_builder_validators: ^11.3.0
-  gap: ^3.1.0
+  gap: ^3.1.1
   image_gallery_saver_plus: ^5.1.1
   image_picker: ^1.2.4
   in_app_purchase: ^3.3.2 # FOSS_REMOVE
